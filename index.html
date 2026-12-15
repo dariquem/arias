@@ -2,588 +2,474 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>DARIQUEM | Ingeniería, Telecomunicaciones y Distribución Mayorista</title>
-    
-    <!-- ========== METAETIQUETAS PARA REDES SOCIALES (OPEN GRAPH) ========== -->
-    <meta property="og:title" content="DARIQUEM - Ingeniería y distribución mayorista de equipos tecnológicos">
-    <meta property="og:description" content="Soluciones en redes, videovigilancia, control de acceso y automatización. Distribuidor autorizado de Hikvision, ZKTeco, TP-Link. Implementaciones con MikroTik, Ubiquiti, Cisco, Aruba. Precios de mayorista en Ecuador.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DARIQUEM | Ingeniería, Redes, Infraestructura y Ciberseguridad</title>
+
+    <meta name="description" content="DARIQUEM ofrece servicios profesionales de ingeniería, redes, telecomunicaciones, videovigilancia CCTV, infraestructura TI, servidores, ciberseguridad y automatización en Ecuador.">
+    <meta name="keywords" content="MikroTik, redes, telecomunicaciones, CCTV, videovigilancia, servidores Linux, Proxmox, pfSense, Wazuh, Zabbix, ciberseguridad, Ecuador">
+    <meta property="og:title" content="DARIQUEM | Servicios profesionales de ingeniería y tecnología">
+    <meta property="og:description" content="Diseño, implementación, configuración y soporte de redes, videovigilancia, servidores, infraestructura TI y seguridad informática.">
     <meta property="og:image" content="https://dariquem.github.io/arias/assets/img/preview.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dariquem.github.io/arias/">
     <meta property="og:site_name" content="DARIQUEM">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="DARIQUEM - Ingeniería y tecnología para empresas">
-    <meta name="twitter:description" content="Equipos a precio mayorista e integración profesional. Cotiza sin compromiso.">
-    <meta name="twitter:image" content="https://github.com/dariquem/arias/blob/main/https://github.com/dariquem/arias/blob/main/assets/images/preview.jpg">
-    <meta name="description" content="Más de 15 años de experiencia. Venta de equipos a precio mayorista e integración profesional. Distribuidor SISEGUSA en Ecuador.">
-    
-    <!-- Bootstrap 5 -->
+    <meta name="twitter:title" content="DARIQUEM | Ingeniería y tecnología">
+    <meta name="twitter:description" content="Soluciones profesionales en redes, CCTV, infraestructura TI y ciberseguridad.">
+    <meta name="twitter:image" content="https://dariquem.github.io/arias/assets/img/preview.jpg">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome 6 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        :root {
+            --navy: #0a1c2f;
+            --blue: #1c6e8f;
+            --ink: #1e2a3e;
+            --muted: #64748b;
+            --soft: #f4f7fa;
         }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body {
+            margin: 0;
             font-family: 'Inter', sans-serif;
-            color: #1e2a3e;
-            background-color: #ffffff;
-            line-height: 1.5;
+            color: var(--ink);
+            background: #fff;
+            line-height: 1.65;
         }
-        /* Navbar */
         .navbar {
-            background-color: #ffffff !important;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
-            padding: 0.9rem 0;
-            border-bottom: 1px solid #eef2f6;
+            background: #fff;
+            box-shadow: 0 4px 20px rgba(0,0,0,.05);
+            padding: .85rem 0;
         }
         .navbar-brand {
             font-weight: 800;
-            font-size: 1.7rem;
-            letter-spacing: -0.5px;
-            background: linear-gradient(135deg, #0B2B4A, #1C6E8F);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
+            font-size: 1.65rem;
+            letter-spacing: -.5px;
+            color: var(--navy);
         }
-        .nav-link {
-            font-weight: 500;
-            color: #2c3e50 !important;
-            margin: 0 0.25rem;
-            transition: 0.2s;
-        }
-        .nav-link:hover {
-            color: #1c6e8f !important;
-        }
-        /* Hero */
+        .navbar-brand span { color: var(--blue); }
+        .nav-link { color: #304256 !important; font-weight: 600; margin: 0 .2rem; }
+        .nav-link:hover { color: var(--blue) !important; }
         .hero {
             position: relative;
-            background: linear-gradient(120deg, #0A1C2F 0%, #134B6B 100%);
-            color: white;
-            padding: 5rem 0;
             overflow: hidden;
+            color: #fff;
+            padding: 6.2rem 0;
+            background: linear-gradient(120deg, #091a2c 0%, #124b6a 100%);
         }
-        .hero::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" opacity="0.08"><path fill="white" d="M769 229L1037 260.9M927 880L731 737 520 660 309 737 113 880 397 880 809 880 927 880M31 264L102 258 99 230 128 227 144 252 147 201 200 191 247 222 262 209 297 173 335 173 349 192 386 208 426 221 435 249 458 218 463 285 420 333 444 368 458 417 447 464 400 475 375 510 321 531 249 541 187 535 125 505 84 471 57 432 32 395 31 264z"/></svg>');
-            background-repeat: repeat;
-            background-size: 45px;
-            opacity: 0.1;
-            pointer-events: none;
-        }
-        /* Logo de fondo difuminado - marca de agua */
         .hero::after {
             content: "";
             position: absolute;
-            bottom: 20px;
-            right: 20px;
-            width: 280px;
-            height: 280px;
-            background: url('assets/img/logo-dariquem.png') no-repeat center;
-            background-size: contain;
-            opacity: 0.12;
-            filter: blur(1.5px);
-            pointer-events: none;
-            z-index: 1;
+            width: 340px;
+            height: 340px;
+            right: -70px;
+            bottom: -110px;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 50%;
+            box-shadow: 0 0 0 35px rgba(255,255,255,.035), 0 0 0 75px rgba(255,255,255,.025);
         }
-        @media (max-width: 768px) {
-            .hero::after {
-                width: 150px;
-                height: 150px;
-                opacity: 0.1;
-                bottom: 10px;
-                right: 10px;
-            }
-        }
-        .hero-content {
-            position: relative;
-            z-index: 2;
+        .hero-content { position: relative; z-index: 1; }
+        .hero-badge {
+            display: inline-block;
+            padding: .4rem 1rem;
+            margin-bottom: 1.2rem;
+            border: 1px solid rgba(255,255,255,.25);
+            border-radius: 50px;
+            background: rgba(255,255,255,.1);
+            font-size: .85rem;
         }
         .hero-title {
-            font-size: 3rem;
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: clamp(2.2rem, 5vw, 3.7rem);
+            line-height: 1.12;
             font-weight: 800;
-            letter-spacing: -0.02em;
+            letter-spacing: -.04em;
         }
-        .hero-badge {
-            background: rgba(255,255,255,0.2);
-            backdrop-filter: blur(4px);
-            display: inline-block;
-            padding: 0.3rem 1rem;
-            border-radius: 40px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            margin-bottom: 1.2rem;
-        }
-        .btn-outline-light {
-            border-width: 2px;
-        }
-        /* Secciones */
+        .hero-copy { max-width: 760px; margin: 1.4rem auto 0; color: #e2edf4; font-size: 1.12rem; }
+        .btn-brand { background: var(--blue); color: #fff; border: 1px solid var(--blue); }
+        .btn-brand:hover { background: #155a76; color: #fff; border-color: #155a76; }
+        .section { padding: 4.5rem 0; }
+        .section-soft { background: var(--soft); }
         .section-title {
-            font-weight: 700;
-            font-size: 2rem;
-            margin-bottom: 2rem;
-            position: relative;
             display: inline-block;
+            margin-bottom: 1.2rem;
+            font-weight: 800;
+            letter-spacing: -.03em;
+            color: var(--navy);
         }
-        .section-title:after {
-            content: '';
+        .section-title::after {
+            content: "";
             display: block;
-            width: 60px;
-            height: 3px;
-            background: #1c6e8f;
-            margin-top: 10px;
-            border-radius: 4px;
+            width: 58px;
+            height: 4px;
+            margin-top: .7rem;
+            border-radius: 5px;
+            background: var(--blue);
         }
-        .card-hover {
-            transition: all 0.25s ease-in-out;
-            border: none;
-            box-shadow: 0 6px 18px rgba(0,0,0,0.05);
-            border-radius: 1.2rem;
-            overflow: hidden;
+        .section-intro { max-width: 780px; color: var(--muted); }
+        .service-card {
             height: 100%;
-            display: flex;
-            flex-direction: column;
+            padding: 1.8rem;
+            border: 1px solid #e8eef3;
+            border-radius: 1.1rem;
+            background: #fff;
+            box-shadow: 0 8px 24px rgba(15,35,55,.045);
+            transition: transform .2s ease, box-shadow .2s ease;
         }
-        .card-hover:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.12);
+        .service-card:hover { transform: translateY(-5px); box-shadow: 0 16px 32px rgba(15,35,55,.1); }
+        .service-icon {
+            display: inline-flex;
+            width: 54px;
+            height: 54px;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            border-radius: 15px;
+            color: var(--blue);
+            background: #eaf4f8;
+            font-size: 1.45rem;
         }
-        .card-body {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
+        .service-card h3 { font-size: 1.18rem; font-weight: 750; color: var(--navy); }
+        .service-card p { color: var(--muted); margin-bottom: 0; }
+        .service-card ul { color: #526477; padding-left: 1.1rem; margin: .9rem 0 0; }
+        .service-card li { margin-bottom: .25rem; }
+        .feature-panel {
+            height: 100%;
+            padding: 2rem;
+            border-radius: 1.2rem;
+            background: var(--navy);
+            color: #fff;
         }
-        .card-body .btn {
-            margin-top: auto;
-            align-self: flex-start;
-        }
-        /* Imágenes uniformes en el carrusel */
-        .card-img-top {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            object-position: center;
-            background-color: #f8fafc;
-        }
-        @media (max-width: 768px) {
-            .card-img-top {
-                height: 160px;
-            }
-        }
-        .badge-mayorista {
-            background: #e8b82e20;
-            color: #b5710e;
-            font-weight: 600;
-            border-radius: 50px;
-            padding: 0.25rem 0.9rem;
-            font-size: 0.7rem;
-        }
-        .price-tag {
-            font-weight: 700;
-            color: #1e4a76;
-            font-size: 1.2rem;
-        }
-        .certif-img {
-            max-width: 100%;
-            border-radius: 1rem;
-            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
-            border: 1px solid #e9ecef;
-        }
-        footer {
-            background-color: #0f212f;
-            color: #cddfe7;
-        }
-        .footer-link {
-            color: #bdd3e0;
-            text-decoration: none;
-        }
-        .footer-link:hover {
-            color: white;
-        }
-        @media (max-width: 768px) {
-            .hero-title { font-size: 2.2rem; }
-            .section-title { font-size: 1.7rem; }
-        }
-        /* Estilo para los botones del carrusel */
-        .carousel-control-prev-icon, .carousel-control-next-icon {
-            background-color: #1c6e8f;
+        .feature-panel p { color: #d2e0e9; }
+        .feature-item { display: flex; gap: .8rem; margin-bottom: 1rem; }
+        .feature-item i { color: #72c1df; margin-top: .25rem; }
+        .step-number {
+            display: inline-flex;
+            width: 42px;
+            height: 42px;
+            align-items: center;
+            justify-content: center;
             border-radius: 50%;
-            padding: 1.2rem;
-            background-size: 50%;
+            background: #eaf4f8;
+            color: var(--blue);
+            font-weight: 800;
+        }
+        .profile-card, .contact-card {
+            height: 100%;
+            padding: 2rem;
+            border: 1px solid #e8eef3;
+            border-radius: 1.2rem;
+            background: #fff;
+            box-shadow: 0 8px 24px rgba(15,35,55,.05);
+        }
+        .profile-icon { color: var(--blue); }
+        .contact-link { color: var(--blue); text-decoration: none; overflow-wrap: anywhere; }
+        .contact-link:hover { text-decoration: underline; }
+        footer { background: #0b1e2c; color: #c8d7e0; }
+        .footer-link { color: #c8d7e0; text-decoration: none; }
+        .footer-link:hover { color: #fff; }
+        @media (max-width: 768px) {
+            .hero { padding: 4.5rem 0; }
+            .section { padding: 3.3rem 0; }
         }
     </style>
 </head>
 <body>
 
-<!-- Navegación -->
 <nav class="navbar navbar-expand-lg sticky-top">
     <div class="container">
-        <a class="navbar-brand" href="#">DARIQUEM</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+        <a class="navbar-brand" href="#inicio">DARI<span>QUEM</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarMain">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <ul class="navbar-nav ms-auto">
                 <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
-                <li class="nav-item"><a class="nav-link" href="#productos">Equipos</a></li>
                 <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link" href="#implementaciones">Implementaciones</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#metodologia">Cómo trabajamos</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
             </ul>
         </div>
     </div>
 </nav>
 
-<!-- Hero principal -->
-<section class="hero" id="inicio">
-    <div class="container hero-content">
-        <div class="row align-items-center">
-            <div class="col-lg-8 mx-auto text-center">
-                <span class="hero-badge"><i class="fas fa-certificate me-1"></i> Ingeniería especializada · Distribuidor mayorista</span>
-                <h1 class="hero-title">Soluciones de ingeniería y tecnología para empresas</h1>
-                <p class="lead mt-3">+15 años diseñando redes, sistemas de seguridad y automatización. <br class="d-none d-md-block">Venta de equipos a <strong>precio de mayorista</strong> e integración profesional.</p>
-                <div class="mt-4">
-                    <a href="#productos" class="btn btn-primary btn-lg me-2 shadow-sm"><i class="fas fa-boxes me-2"></i>Ver equipos</a>
-                    <a href="#contacto" class="btn btn-outline-light btn-lg"><i class="fas fa-headset me-2"></i>Cotizar proyecto</a>
-                </div>
-            </div>
+<header class="hero" id="inicio">
+    <div class="container hero-content text-center">
+        <span class="hero-badge"><i class="fas fa-network-wired me-2"></i>Ingeniería · Tecnología · Seguridad</span>
+        <h1 class="hero-title">Diseñamos, implementamos y protegemos tu infraestructura tecnológica</h1>
+        <p class="hero-copy">
+            Servicios profesionales en redes, telecomunicaciones, videovigilancia, servidores,
+            infraestructura TI y ciberseguridad. Soluciones adaptadas a las necesidades de tu empresa o proyecto.
+        </p>
+        <div class="mt-4 d-flex justify-content-center flex-wrap gap-3">
+            <a href="#servicios" class="btn btn-brand btn-lg px-4"><i class="fas fa-list-check me-2"></i>Conocer servicios</a>
+            <a href="https://wa.me/593992965212?text=Hola%2C%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios%20profesionales."
+               class="btn btn-outline-light btn-lg px-4" target="_blank" rel="noopener">
+                <i class="fab fa-whatsapp me-2"></i>Solicitar asesoría
+            </a>
         </div>
     </div>
-</section>
+</header>
 
-<div class="container py-4">
+<main>
+    <section id="servicios" class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Servicios profesionales</h2>
+                <p class="section-intro mx-auto">
+                    Acompañamos a empresas y clientes en el diseño, configuración, implementación y mantenimiento
+                    de soluciones tecnológicas. Nuestro trabajo se centra en el servicio especializado y la correcta
+                    puesta en marcha de cada proyecto.
+                </p>
+            </div>
 
-    <!-- Distribuidor oficial SISEGUSA -->
-    <div class="row justify-content-center my-4">
-        <div class="col-md-10">
-            <div class="alert alert-light border-start border-4 border-warning shadow-sm p-4" role="alert">
-                <div class="d-flex flex-wrap align-items-center">
-                    <i class="fas fa-tags fa-2x me-3" style="color:#e67e22;"></i>
-                    <div><strong>📦 Distribuidor autorizado de SISEGUSA</strong> — Equipos originales Hikvision, ZKTeco, TP-Link, y más. <span class="fw-bold text-dark">Precios mayoristas para integradores e instaladores.</span> Garantía directa y stock en Ecuador.</div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>Redes y telecomunicaciones</h3>
+                        <p>Diseño, configuración, optimización y diagnóstico de redes empresariales y de proveedores de Internet.</p>
+                        <ul>
+                            <li>MikroTik RouterOS y routing avanzado</li>
+                            <li>Configuración de equipos Cisco y Ubiquiti</li>
+                            <li>VLAN, IPv4, IPv6, VPN y BGP</li>
+                            <li>Redes inalámbricas y enlaces</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-video"></i></div>
+                        <h3>Videovigilancia y CCTV</h3>
+                        <p>Implementación de sistemas de videovigilancia para viviendas, comercios y empresas.</p>
+                        <ul>
+                            <li>Instalación y configuración de cámaras IP</li>
+                            <li>Configuración de NVR y almacenamiento</li>
+                            <li>Visualización local y acceso remoto</li>
+                            <li>Integración y mantenimiento del sistema</li>
+                        </ul>
+                        <p class="small mt-3"><strong>Servicio de instalación e integración.</strong> Los equipos se cotizan según los requerimientos de cada proyecto; no ofrecemos precios de distribución mayorista.</p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-server"></i></div>
+                        <h3>Servidores e infraestructura TI</h3>
+                        <p>Implementación y administración de plataformas para mantener los servicios tecnológicos operativos.</p>
+                        <ul>
+                            <li>Servidores Linux</li>
+                            <li>Virtualización con Proxmox</li>
+                            <li>Docker y contenedores</li>
+                            <li>Administración y respaldos de servicios</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Seguridad informática</h3>
+                        <p>Configuración de controles y herramientas para fortalecer la seguridad de redes y sistemas.</p>
+                        <ul>
+                            <li>Firewalls pfSense</li>
+                            <li>Monitoreo de eventos con Wazuh</li>
+                            <li>Revisión de registros y alertas</li>
+                            <li>Buenas prácticas de seguridad</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Monitoreo y observabilidad</h3>
+                        <p>Supervisión de infraestructura para identificar incidentes, evaluar disponibilidad y analizar el rendimiento.</p>
+                        <ul>
+                            <li>Monitoreo con Zabbix</li>
+                            <li>Paneles y métricas con Grafana</li>
+                            <li>Alertas y notificaciones</li>
+                            <li>Seguimiento de disponibilidad y capacidad</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="service-card">
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3>Automatización y desarrollo</h3>
+                        <p>Desarrollo de herramientas e integraciones para optimizar tareas y procesos técnicos.</p>
+                        <ul>
+                            <li>Automatización con Python y PHP</li>
+                            <li>Integración de APIs y servicios</li>
+                            <li>Scripts y herramientas internas</li>
+                            <li>Aplicaciones y paneles web</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- SECCIÓN: EQUIPOS DESTACADOS (CARRUSEL) -->
-    <section id="productos">
-        <div class="d-flex justify-content-between align-items-center flex-wrap">
-            <h2 class="section-title">Equipos destacados · Venta mayorista</h2>
-            <span class="badge-mayorista mb-2"><i class="fas fa-chart-line me-1"></i> Precios de distribuidor</span>
-        </div>
-        <p class="text-muted mb-4">Ofrecemos equipos de marcas líderes en seguridad, redes y control de acceso. Contáctanos para lista completa de precios y asesoría técnica.</p>
-
-        <div id="carouselProductos" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-                <!-- Slide 1 -->
-                <div class="carousel-item active">
-                    <div class="row g-4">
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/DS-2CD1643G2-LIZSU.png" class="card-img-top" alt="Cámara Hikvision 4MP">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">Cámara IP Hikvision 4MP</h5>
-                                    <p class="small text-secondary">DS-2CD1643G2-LIZSU · Varifocal, H.265+, IR 30m, PoE.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Precio mayorista</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Consultar</a>
-                                    </div>
-                                </div>
+    <section id="experiencia" class="section section-soft">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5">
+                    <div class="feature-panel">
+                        <span class="text-uppercase small fw-bold" style="letter-spacing:.12em;color:#8bc9e0;">Enfoque de trabajo</span>
+                        <h2 class="h2 fw-bold mt-3">Tecnología aplicada a necesidades reales</h2>
+                        <p class="mt-3">Cada implementación parte de entender el entorno, los objetivos y los requerimientos técnicos del cliente.</p>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Evaluación y diagnóstico de la infraestructura.</span></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Propuesta técnica de acuerdo con el alcance del proyecto.</span></div>
+                        <div class="feature-item"><i class="fas fa-check-circle"></i><span>Configuración, implementación y pruebas.</span></div>
+                        <div class="feature-item mb-0"><i class="fas fa-check-circle"></i><span>Documentación y acompañamiento técnico según lo contratado.</span></div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="profile-card">
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <i class="fas fa-user-tie fa-3x profile-icon"></i>
+                            <div>
+                                <h2 class="h3 fw-bold mb-1">Ing. Juan Enrique Arias</h2>
+                                <p class="text-secondary mb-0">Electrónica y Telecomunicaciones</p>
                             </div>
                         </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/NVRAcuSense16CH.jpg" class="card-img-top" alt="NVR Hikvision AcuSense">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">NVR AcuSense 16CH</h5>
-                                    <p class="small text-secondary">DS-7616NXI-K2 · H.265+, 2 bahías, detección inteligente.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Stock directo</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Cotizar</a>
-                                    </div>
-                                </div>
+                        <p>
+                            Cuento con experiencia práctica en administración de redes, telecomunicaciones,
+                            servidores e infraestructura tecnológica. Trabajo con plataformas y herramientas
+                            utilizadas en entornos empresariales y de proveedores de servicios de Internet.
+                        </p>
+                        <p>
+                            También desarrollo soluciones mediante programación y automatización, utilizando
+                            tecnologías como Python, PHP y herramientas de integración. Actualmente continúo
+                            fortaleciendo mis conocimientos en ciberseguridad mediante formación especializada,
+                            incluido el Certificado Profesional de Ciberseguridad de Google.
+                        </p>
+                        <div class="border-top pt-3 mt-3">
+                            <strong class="d-block mb-2">Tecnologías y plataformas</strong>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge text-bg-light border">MikroTik</span>
+                                <span class="badge text-bg-light border">Cisco</span>
+                                <span class="badge text-bg-light border">Ubiquiti</span>
+                                <span class="badge text-bg-light border">Linux</span>
+                                <span class="badge text-bg-light border">Proxmox</span>
+                                <span class="badge text-bg-light border">pfSense</span>
+                                <span class="badge text-bg-light border">Wazuh</span>
+                                <span class="badge text-bg-light border">Zabbix</span>
+                                <span class="badge text-bg-light border">Grafana</span>
+                                <span class="badge text-bg-light border">Docker</span>
+                                <span class="badge text-bg-light border">Python</span>
+                                <span class="badge text-bg-light border">PHP</span>
                             </div>
                         </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/ZK-SPEEDFACEV3L-RFID.png" class="card-img-top" alt="Control acceso ZKTeco">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">Control acceso Biométrico</h5>
-                                    <p class="small text-secondary">ZK-SpeedFace V3L · reconocimiento facial, WiFi, 500 rostros, 300 tarjetas.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Oferta mayorista</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Info</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/TP-LINK-TL-SG2428P.png" class="card-img-top" alt="Switch PoE TP-Link">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">Switch PoE Gigabit</h5>
-                                    <p class="small text-secondary">TP-Link TL-SG2428P · 24 puertos PoE+, administrable, 250W.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Precio distribuidor</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Consultar</a>
-                                    </div>
-                                </div>
-                            </div>
+                        <div class="mt-3 small text-secondary">
+                            <i class="fas fa-award me-2"></i>Formación especializada en el ecosistema Ubiquiti:
+                            UniFi Apps &amp; Tools Specialist (Ubiquiti Academy).
                         </div>
                     </div>
                 </div>
-                <!-- Slide 2 -->
-                <div class="carousel-item">
-                    <div class="row g-4">
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/DS-2DE4425IW-DE.png" class="card-img-top" alt="Cámara PTZ Hikvision">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">Cámara PTZ 4MP</h5>
-                                    <p class="small text-secondary">DS-2DE4425IW-DE · Zoom 25x, IR 100m, PoE+, audio bidireccional.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Precio especial</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Consultar</a>
-                                    </div>
-                                </div>
-                            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia" class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">¿Cómo trabajamos?</h2>
+                <p class="section-intro mx-auto">Un proceso claro para que conozcas el alcance técnico antes de iniciar.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="step-number mb-3">1</div>
+                    <h3 class="h5 fw-bold">Conversamos</h3>
+                    <p class="text-secondary">Conocemos tu necesidad, entorno y objetivos.</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-number mb-3">2</div>
+                    <h3 class="h5 fw-bold">Evaluamos</h3>
+                    <p class="text-secondary">Revisamos los requerimientos y definimos el alcance.</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-number mb-3">3</div>
+                    <h3 class="h5 fw-bold">Implementamos</h3>
+                    <p class="text-secondary">Ejecutamos la configuración o instalación acordada.</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="step-number mb-3">4</div>
+                    <h3 class="h5 fw-bold">Validamos</h3>
+                    <p class="text-secondary">Realizamos pruebas y entregamos las indicaciones técnicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section section-soft">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Cuéntanos sobre tu proyecto</h2>
+                <p class="section-intro mx-auto">
+                    Describe brevemente lo que necesitas. Revisaremos tu requerimiento para orientarte sobre
+                    el servicio y el alcance técnico adecuado.
+                </p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="contact-card">
+                        <h3 class="h4 fw-bold mb-4">Contacto</h3>
+                        <p class="mb-3"><i class="fab fa-whatsapp text-success me-3 fs-4"></i><strong>WhatsApp</strong><br>
+                            <a class="contact-link ms-5" href="https://wa.me/593992965212" target="_blank" rel="noopener">+593 99 296 5212</a></p>
+                        <p class="mb-3"><i class="fas fa-envelope text-primary me-3 fs-4"></i><strong>Correo electrónico</strong><br>
+                            <a class="contact-link ms-5" href="mailto:jarias@DARIQUEM.com">jarias@DARIQUEM.com</a></p>
+                        <p class="text-secondary small mb-0"><i class="fas fa-map-marker-alt text-danger me-2"></i>Atención a proyectos en Ecuador, previa coordinación.</p>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-card">
+                        <h3 class="h4 fw-bold">Solicitar asesoría por WhatsApp</h3>
+                        <p class="text-secondary">Puedes escribirnos indicando el servicio que necesitas y una breve descripción del proyecto.</p>
+                        <div class="bg-light rounded-3 p-3 mb-4">
+                            <strong>Ejemplos de solicitudes:</strong>
+                            <ul class="mb-0 mt-2">
+                                <li>Necesito instalar cámaras de videovigilancia en mi negocio.</li>
+                                <li>Requiero configurar o mejorar mi red empresarial.</li>
+                                <li>Necesito implementar un servidor o firewall.</li>
+                                <li>Busco monitorear mis equipos y servicios tecnológicos.</li>
+                            </ul>
                         </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/CCR1009-8G-1S+.jfif" class="card-img-top" alt="Router MikroTik CCR">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">Router MikroTik CCR</h5>
-                                    <p class="small text-secondary">CCR1009-8G-1S+ · 8 puertos Gigabit, SFP+, RouterOS L6.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Bajo pedido</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Cotizar</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/UPS-Forza-1000VA.jfif" class="card-img-top" alt="UPS Forza 1000VA">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">UPS Forza 1000VA</h5>
-                                    <p class="small text-secondary">Interactivo, regulación AVR, 6 tomas, software de gestión.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Stock Ecuador</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Consultar</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-6 col-lg-3">
-                            <div class="card card-hover">
-                                <img src="assets/images/U6-Pro-WiFi 6.jfif" class="card-img-top" alt="AP UniFi 6 Pro">
-                                <div class="card-body">
-                                    <h5 class="fw-bold">AP UniFi 6 Pro</h5>
-                                    <p class="small text-secondary">U6-Pro · WiFi 6, 4x4 MU-MIMO, 5.3 Gbps, PoE+.</p>
-                                    <div class="d-flex justify-content-between align-items-center mt-2">
-                                        <span class="price-tag">Disponible</span>
-                                        <a href="#contacto" class="btn btn-sm btn-outline-primary">Consultar</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        <a href="https://wa.me/593992965212?text=Hola%2C%20deseo%20solicitar%20asesor%C3%ADa%20sobre%20un%20servicio%20de%20DARIQUEM.%20Mi%20requerimiento%20es%3A"
+                           class="btn btn-success btn-lg" target="_blank" rel="noopener">
+                            <i class="fab fa-whatsapp me-2"></i>Describir mi proyecto
+                        </a>
                     </div>
                 </div>
             </div>
-            <!-- Controles del carrusel -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselProductos" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Anterior</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselProductos" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Siguiente</span>
-            </button>
-            <!-- Indicadores -->
-            <div class="carousel-indicators position-static mt-4">
-                <button type="button" data-bs-target="#carouselProductos" data-bs-slide-to="0" class="active bg-primary" aria-current="true" style="width: 10px; height: 10px; border-radius: 50%; margin: 0 5px;"></button>
-                <button type="button" data-bs-target="#carouselProductos" data-bs-slide-to="1" class="bg-secondary" style="width: 10px; height: 10px; border-radius: 50%; margin: 0 5px;"></button>
-            </div>
-        </div>
-
-        <div class="text-center mt-4">
-            <a href="#contacto" class="btn btn-link">📋 Lista completa de productos y precios →</a>
         </div>
     </section>
+</main>
 
-    <!-- SERVICIOS -->
-    <section id="servicios" class="mt-5 pt-3">
-        <h2 class="section-title">Servicios de integración y consultoría</h2>
-        <div class="row g-4 mt-2">
-            <div class="col-md-6">
-                <div class="card card-hover p-4">
-                    <i class="fas fa-globe fa-2x mb-3" style="color:#1c6e8f;"></i>
-                    <h4>Redes ISP y Corporativas</h4>
-                    <p>Diseño y optimización de redes de datos, enlaces de fibra óptica, routing avanzado, balanceo de carga y alta disponibilidad. Especialistas en WISPs y proveedores locales.</p>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="card card-hover p-4">
-                    <i class="fas fa-shield-alt fa-2x mb-3" style="color:#1c6e8f;"></i>
-                    <h4>Seguridad Electrónica</h4>
-                    <p>Videovigilancia profesional con IA (Hikvision), alarmas perimetrales, control de accesos biométrico, integración de sistemas para monitoreo remoto.</p>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="card card-hover p-4">
-                    <i class="fas fa-microchip fa-2x mb-3" style="color:#1c6e8f;"></i>
-                    <h4>Automatización y desarrollo Python</h4>
-                    <p>Scripts a medida, integración con APIs (WhatsApp, Telegram, Hikvision ISAPI, paneles solares), dashboards de telemetría y notificaciones inteligentes.</p>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="card card-hover p-4">
-                    <i class="fas fa-charging-station fa-2x mb-3" style="color:#1c6e8f;"></i>
-                    <h4>Proyectos Llave en Mano</h4>
-                    <p>Desde el estudio técnico hasta la instalación y puesta en marcha. Cobertura nacional, asesoría personalizada y soporte post-venta.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- IMPLEMENTACIONES PREMIUM -->
-    <section id="implementaciones" class="mt-5 bg-light rounded-4 p-4 p-md-5">
-        <div class="text-center mb-4">
-            <h2 class="section-title" style="display: inline-block;">Implementaciones con tecnología de punta</h2>
-            <p class="mt-2">No solo distribuimos, también integramos soluciones empresariales con las marcas más robustas del mercado.</p>
-        </div>
-        <div class="row align-items-center g-4">
-            <div class="col-lg-8">
-                <div class="row row-cols-2 row-cols-md-4 g-3 text-center">
-                    <div class="col"><i class="fab fa-cloud-upload-alt fa-3x text-secondary"></i><p class="fw-bold mt-2">MikroTik</p><small>RouterOS, enlaces inalámbricos, routing avanzado</small></div>
-                    <div class="col"><i class="fas fa-wifi fa-3x text-secondary"></i><p class="fw-bold mt-2">Ubiquiti</p><small>UniFi, airMAX, redes WISP / PTP</small></div>
-                    <div class="col"><i class="fas fa-network-wired fa-3x text-secondary"></i><p class="fw-bold mt-2">Ruijie</p><small>Switches, Wi-Fi 6 empresarial, SDN</small></div>
-                    <div class="col"><i class="fas fa-building fa-3x text-secondary"></i><p class="fw-bold mt-2">Aruba & Cisco</p><small>Redes corporativas, seguridad perimetral, campus</small></div>
-                </div>
-                <p class="mt-4 text-muted text-center"><i class="fas fa-tools me-1"></i> Realizamos diseño, configuración e integración de estas marcas. (No comercializamos equipos Cisco/Aruba directamente, solo servicios de implementación).</p>
-            </div>
-            <div class="col-lg-4 text-center">
-                <div class="p-3 border rounded-3 bg-white">
-                    <i class="fas fa-check-circle text-success fa-2x mb-2"></i>
-                    <h5>Certificación Oficial</h5>
-                    <p class="small">Ing. Juan Enrique Arias · <strong>UniFi Apps & Tools Specialist</strong> (Ubiquiti Academy)</p>
-                    <img src="assets/images/ubiquiti.png" alt="Certificado Ubiquiti" class="img-fluid rounded mt-2 certif-img" style="max-width: 200px;">
-                    <p class="small text-muted mt-2">Certificación vigente · Soporte experto en ecosistema UniFi.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SOBRE EL INGENIERO -->
-    <section class="mt-5">
-        <div class="row align-items-center">
-            <div class="col-md-5 mb-4 mb-md-0">
-                <div class="bg-white p-4 rounded-4 shadow-sm text-center">
-                    <i class="fas fa-user-tie fa-4x" style="color:#1c6e8f;"></i>
-                    <h3 class="mt-3">Ing. Juan Enrique Arias</h3>
-                    <p class="text-secondary">Electrónica y Telecomunicaciones · Desarrollador Python</p>
-                    <p>+15 años liderando proyectos de redes, seguridad electrónica y automatización. Experiencia en integración de sistemas críticos y asesoría técnica para empresas.</p>
-                    <hr>
-                    <p><i class="fas fa-check-circle text-success me-2"></i> Distribuidor Mayorista SISEGUSA<br>
-                    <i class="fas fa-check-circle text-success me-2"></i> Implementador certificado Hikvision, ZKTeco, TP-Link, Ubiquiti</p>
-                </div>
-            </div>
+<footer>
+    <div class="container py-4">
+        <div class="row g-4 align-items-center">
             <div class="col-md-7">
-                <h2 class="section-title">¿Por qué DARIQUEM?</h2>
-                <p class="fs-5">Somos una empresa ecuatoriana con sólida trayectoria, ofrecemos soluciones integrales que combinan <strong>hardware de calidad, software a medida y servicio especializado</strong>. Nuestro diferencial está en entender las necesidades de cada cliente y proponer la tecnología justa.</p>
-                <div class="row mt-4">
-                    <div class="col-sm-6 mb-3">
-                        <div class="d-flex"><i class="fas fa-dollar-sign fa-lg text-primary me-3"></i><div><strong>Precios Mayoristas</strong><br>Sin intermediarios, directo al integrador.</div></div>
-                    </div>
-                    <div class="col-sm-6 mb-3">
-                        <div class="d-flex"><i class="fas fa-headset fa-lg text-primary me-3"></i><div><strong>Soporte técnico post-venta</strong><br>Asesoría y garantía real.</div></div>
-                    </div>
-                    <div class="col-sm-6 mb-3">
-                        <div class="d-flex"><i class="fas fa-code fa-lg text-primary me-3"></i><div><strong>Desarrollo a medida</strong><br>Automatizaciones, integración API y bots.</div></div>
-                    </div>
-                    <div class="col-sm-6 mb-3">
-                        <div class="d-flex"><i class="fas fa-truck-fast fa-lg text-primary me-3"></i><div><strong>Logística nacional</strong><br>Entregas en todo Ecuador.</div></div>
-                    </div>
-                </div>
+                <h2 class="h5 fw-bold text-white">DARIQUEM</h2>
+                <p class="small mb-0">Ingeniería, redes, infraestructura tecnológica y seguridad informática.</p>
+            </div>
+            <div class="col-md-5 text-md-end">
+                <a href="#servicios" class="footer-link me-3">Servicios</a>
+                <a href="#experiencia" class="footer-link me-3">Experiencia</a>
+                <a href="#contacto" class="footer-link">Contacto</a>
             </div>
         </div>
-    </section>
-
-    <!-- CONTACTO -->
-    <section id="contacto" class="mt-5 pt-3 pb-4">
-        <h2 class="section-title">Contacto y cotizaciones</h2>
-        <div class="row g-4">
-            <div class="col-md-5">
-                <div class="card border-0 shadow-sm p-4 h-100">
-                    <h4><i class="fas fa-paper-plane me-2"></i> Solicita información</h4>
-                    <p class="text-muted">Escríbenos por WhatsApp, correo o llámanos para recibir precios de mayorista, cotización de proyectos o soporte técnico.</p>
-                    <ul class="list-unstyled mt-3">
-                        <li class="mb-3"><i class="fab fa-whatsapp fa-fw me-3 text-success fs-4"></i> <strong>WhatsApp:</strong> <a href="https://wa.me/593992965212" class="text-decoration-none" target="_blank">+593 99 296 5212</a></li>
-                        <li class="mb-3"><i class="fas fa-envelope fa-fw me-3 text-primary fs-4"></i> <strong>Email profesional:</strong> <a href="mailto:jarias@DARIQUEM.com" class="text-decoration-none">jarias@DARIQUEM.com</a></li>
-                        <li class="mb-3"><i class="fas fa-map-pin fa-fw me-3 text-danger fs-4"></i> <strong>Oficina técnica:</strong> Quito, Pichincha, Ecuador</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-md-7">
-                <div class="card border-0 shadow-sm p-4 h-100">
-                    <h4><i class="fas fa-chalkboard-user me-2"></i> Asesoría inmediata</h4>
-                    <p>Respondemos en máximo 4 horas hábiles. Para cotizaciones de equipos o proyectos integrales, indícanos los productos o servicios de tu interés.</p>
-                    <div class="bg-light p-3 rounded-3 mt-2">
-                        <i class="fas fa-boxes me-2"></i> <strong>Equipos con mayor disponibilidad:</strong> Cámaras Hikvision, NVR, Switches PoE, Control de Acceso ZKTeco, cables UTP, Fibra óptica, UPS, radios Ubiquiti y más.
-                    </div>
-                    <div class="mt-4 d-flex gap-3 flex-wrap">
-                        <a href="https://wa.me/593992965212?text=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20equipos%20y%20precios%20mayoristas." class="btn btn-success px-4" target="_blank"><i class="fab fa-whatsapp me-2"></i>Consultar por WhatsApp</a>
-                        <a href="mailto:jarias@DARIQUEM.com?subject=Cotización%20equipos%20mayoristas" class="btn btn-outline-primary"><i class="fas fa-envelope me-2"></i>Email comercial</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-<!-- Footer -->
-<footer class="mt-5">
-    <div class="container py-5">
-        <div class="row g-4">
-            <div class="col-md-4">
-                <h5 class="fw-bold text-white">DARIQUEM</h5>
-                <p class="small">Soluciones de ingeniería, telecomunicaciones y distribución de equipos de seguridad y redes a nivel nacional.</p>
-                <i class="fab fa-whatsapp me-2"></i> <a href="https://wa.me/593992965212" class="footer-link">+593 99 296 5212</a>
-            </div>
-            <div class="col-md-4">
-                <h6 class="fw-bold">Enlaces rápidos</h6>
-                <ul class="list-unstyled small">
-                    <li><a href="#productos" class="footer-link">Equipos mayoristas</a></li>
-                    <li><a href="#servicios" class="footer-link">Servicios técnicos</a></li>
-                    <li><a href="#implementaciones" class="footer-link">Implementaciones avanzadas</a></li>
-                    <li><a href="#contacto" class="footer-link">Contacto y cotizaciones</a></li>
-                </ul>
-            </div>
-            <div class="col-md-4">
-                <h6 class="fw-bold">Confianza</h6>
-                <p class="small mb-0">Distribuidor autorizado SISEGUSA · Certificación Ubiquiti · Más de 200 proyectos entregados.</p>
-                <div class="mt-2">
-                    <i class="fas fa-shield-alt text-white-50 me-2"></i><span class="small">Garantía directa fabricante</span>
-                </div>
-            </div>
-        </div>
-        <hr class="mt-4 opacity-25">
+        <hr class="border-light opacity-25 my-4">
         <div class="text-center small">
-            &copy; 2026 DARIQUEM - Ing. Juan Enrique Arias. Todos los derechos reservados.<br>
-            <span class="text-white-50">Venta por mayor a integradores · Precios especiales para proyectos</span>
+            &copy; 2026 DARIQUEM - Ing. Juan Enrique Arias. Todos los derechos reservados.
         </div>
     </div>
 </footer>
